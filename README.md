@@ -37,6 +37,37 @@ I craft **end-to-end software solutions** with **Python**, **AI/ML integration**
 
 ---
 
+## 📚 Project Index
+
+Public, non-fork repositories sorted by **latest push** (newest first). This index is refreshed daily.
+
+<!-- PROJECT_INDEX_START -->
+<table>
+<thead><tr><th>Project</th><th>Last push (UTC)</th><th>Description</th></tr></thead>
+<tbody>
+<tr><td><a href="https://github.com/blaspinto5/motor-multiplataforma">motor-multiplataforma</a></td><td>2026-12-20</td><td>Diseño de un motor de videojuegos 2D y 3D de propósito general. Arquitectura, animación, objetivos para PC, móviles y consolas y pruebas de continuidad.</td></tr>
+<tr><td><a href="https://github.com/blaspinto5/vado-construccion">vado-construccion</a></td><td>2026-12-20</td><td>Prototipo local de construcción voxel en C++20 con colocación por lotes, rotación, persistencia diferencial y pruebas.</td></tr>
+<tr><td><a href="https://github.com/blaspinto5/los-sellos-del-vado">los-sellos-del-vado</a></td><td>2026-12-20</td><td>Juego de estrategia medieval en tiempo real con combate individual, proyectiles físicos y música adaptativa. JavaScript, Canvas 2D y Web Audio.</td></tr>
+<tr><td><a href="https://github.com/blaspinto5/PRO202-Sumativa-Semana9-SQL">PRO202-Sumativa-Semana9-SQL</a></td><td>2026-10-09</td><td>Actividad académica PRO202 semana 9: inventario en SQL Server, informe y evidencias. Blas Pinto, AIEP.</td></tr>
+<tr><td><a href="https://github.com/blaspinto5/PRO205-ENE">PRO205-ENE</a></td><td>2026-10-08</td><td>Proyecto PRO205 ENE: Huellitas, Tecnobox y Códice; código, UML, pruebas y entregables.</td></tr>
+<tr><td><a href="https://github.com/blaspinto5/blasmcp">blasmcp</a></td><td>2026-07-11</td><td>—</td></tr>
+<tr><td><a href="https://github.com/blaspinto5/claude-work-mcp">claude-work-mcp</a></td><td>2026-07-10</td><td>—</td></tr>
+<tr><td><a href="https://github.com/blaspinto5/collabpagfront">collabpagfront</a></td><td>2026-02-20</td><td>—</td></tr>
+<tr><td><a href="https://github.com/blaspinto5/trading_phantom">trading_phantom</a></td><td>2026-02-02</td><td>PLATAFOMRA INTEGRAL CON IA </td></tr>
+<tr><td><a href="https://github.com/blaspinto5/proyectzero">proyectzero</a></td><td>2026-02-02</td><td>—</td></tr>
+<tr><td><a href="https://github.com/blaspinto5/after_s1">after_s1</a></td><td>2025-09-11</td><td>Proyectos independientes, control de versiones continua</td></tr>
+<tr><td><a href="https://github.com/blaspinto5/portafolio_escalable">portafolio_escalable</a></td><td>2025-09-02</td><td>Proyecto en constante desarrollol y expansion.</td></tr>
+<tr><td><a href="https://github.com/blaspinto5/portafolio">portafolio</a></td><td>2024-12-23</td><td>—</td></tr>
+<tr><td><a href="https://github.com/blaspinto5/clase12_12_24">clase12_12_24</a></td><td>2024-12-20</td><td>—</td></tr>
+<tr><td><a href="https://github.com/blaspinto5/clase11_12_24">clase11_12_24</a></td><td>2024-12-20</td><td>—</td></tr>
+<tr><td><a href="https://github.com/blaspinto5/tarea_nuevos_bloques">tarea_nuevos_bloques</a></td><td>2024-12-20</td><td>—</td></tr>
+<tr><td><a href="https://github.com/blaspinto5/Pre-Bootcamp-P-blico">Pre-Bootcamp-P-blico</a></td><td>2024-12-03</td><td>—</td></tr>
+</tbody>
+</table>
+<!-- PROJECT_INDEX_END -->
+
+---
+
 ## 🌟 Featured Projects
 
 <table>
