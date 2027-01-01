@@ -72,7 +72,7 @@ I built a real-time strategy game around a race to bring two seals home. Players
 <table>
 <thead><tr><th>Project</th><th>Last push (UTC)</th><th>Description</th></tr></thead>
 <tbody>
-<tr><td><a href="https://github.com/blaspinto5/motor-multiplataforma">motor-multiplataforma</a></td><td>2026-12-27</td><td>Diseño de un motor de videojuegos 2D y 3D de propósito general. Arquitectura, animación, objetivos para PC, móviles y consolas y pruebas de continuidad.</td></tr>
+<tr><td><a href="https://github.com/blaspinto5/motor-multiplataforma">motor-multiplataforma</a></td><td>2027-01-01</td><td>Diseño de un motor de videojuegos 2D y 3D de propósito general. Arquitectura, animación, objetivos para PC, móviles y consolas y pruebas de continuidad.</td></tr>
 <tr><td><a href="https://github.com/blaspinto5/vado-construccion">vado-construccion</a></td><td>2026-12-27</td><td>Prototipo local de construcción voxel en C++20 con colocación por lotes, rotación, persistencia diferencial y pruebas.</td></tr>
 <tr><td><a href="https://github.com/blaspinto5/los-sellos-del-vado">los-sellos-del-vado</a></td><td>2026-12-27</td><td>Juego de estrategia medieval en tiempo real con combate individual, proyectiles físicos y música adaptativa. JavaScript, Canvas 2D y Web Audio.</td></tr>
 <tr><td><a href="https://github.com/blaspinto5/PRO202-Sumativa-Semana9-SQL">PRO202-Sumativa-Semana9-SQL</a></td><td>2026-10-09</td><td>Actividad académica PRO202 semana 9: inventario en SQL Server, informe y evidencias. Blas Pinto, AIEP.</td></tr>
